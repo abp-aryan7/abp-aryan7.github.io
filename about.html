@@ -6,23 +6,8 @@
 <title>About | Aryan Patel</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/theme.css">
 <style>
-:root{
-    --bg:#0e1116;
-    --bg-alt:#151920;
-    --panel:#151920;
-    --ink:#eef0f3;
-    --ink-soft:#9aa2ae;
-    --ink-faint:#5c6470;
-    --line:#262c36;
-    --accent:#5b8bff;
-    --accent-soft:#1b2436;
-    --laser:#e0332f;
-    --display:'Space Grotesk',sans-serif;
-    --body:'Inter',sans-serif;
-    --mono:'IBM Plex Mono',monospace;
-    --radius:2px;
-  }
   *{box-sizing:border-box;}
   html{scroll-behavior:smooth;}
   body{
@@ -146,7 +131,7 @@
 
   /* ---------- HERO DRAWING ---------- */
   .hero-right{position:relative;}
-  .drawing-svg{width:100%;height:auto;overflow:visible;border:1px solid var(--line);background:#fff;}
+  .drawing-svg{width:100%;height:auto;overflow:visible;border:1px solid var(--line);background:var(--media-bg);}
   .badge-card{
     position:absolute;top:-40px;right:0;
     background:var(--panel);border:1px solid var(--line);padding:16px 18px;
@@ -209,7 +194,7 @@
     margin-left:auto;width:30px;height:30px;border:1px solid var(--line);
     display:flex;align-items:center;justify-content:center;color:var(--accent);flex-shrink:0;
   }
-  .card:hover .tag-arrow{background:var(--accent);color:#fff;border-color:var(--accent);}
+  .card:hover .tag-arrow{background:var(--accent);color:var(--bg);border-color:var(--accent);}
 
   /* ---------- SKILLS ---------- */
   .skills-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;}
@@ -259,19 +244,19 @@
 
   /* ---------- FOOTER QUOTE ---------- */
   footer{
-    background:#0d1420;color:#eef0f3;padding:64px 0;position:relative;overflow:hidden;
+    background:var(--foot-bg);color:var(--ink);padding:64px 0;position:relative;overflow:hidden;
     border-top:1px solid var(--line);
   }
   footer .bp-lines{
     position:absolute;inset:0;opacity:.35;
     background:
-      linear-gradient(#1c2740 1px, transparent 1px) 0 0/48px 48px,
-      linear-gradient(90deg,#1c2740 1px, transparent 1px) 0 0/48px 48px;
+      linear-gradient(var(--foot-grid) 1px, transparent 1px) 0 0/48px 48px,
+      linear-gradient(90deg,var(--foot-grid) 1px, transparent 1px) 0 0/48px 48px;
   }
   .foot-quote{position:relative;text-align:center;max-width:640px;margin:0 auto;}
-  .foot-quote .mark{color:#4a76e8;font-family:var(--display);font-size:30px;}
+  .foot-quote .mark{color:var(--accent);font-family:var(--display);font-size:30px;}
   .foot-quote p{font-family:var(--display);font-size:24px;font-weight:600;line-height:1.4;margin:10px 0 14px;}
-  .foot-quote cite{font-family:var(--mono);font-size:12px;color:#7c88a6;font-style:normal;}
+  .foot-quote cite{font-family:var(--mono);font-size:12px;color:var(--ink-soft);font-style:normal;}
 
   @media (max-width:900px){
     .nav-links{display:none;}
@@ -305,7 +290,7 @@
 .page-hero .lede{font-size:17px;line-height:1.6;color:var(--ink-soft);max-width:640px;margin:0 0 20px;}
 .page-hero .tags{margin-top:8px;}
 
-.page-media{width:100%;border:1px solid var(--line);background:#fff;overflow:hidden;margin:0 0 8px;}
+.page-media{width:100%;border:1px solid var(--line);background:var(--media-bg);overflow:hidden;margin:0 0 8px;}
 .page-media img,.page-media svg{width:100%;height:auto;display:block;}
 .media-caption{font-family:var(--mono);font-size:11px;color:var(--ink-faint);letter-spacing:.03em;margin-bottom:44px;}
 
@@ -398,14 +383,14 @@
 .icon-link:hover{border-color:var(--accent);color:var(--accent);}
 .foot-links{
   position:relative;margin-top:32px;display:flex;gap:24px;justify-content:center;flex-wrap:wrap;
-  font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#8b96b3;
+  font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);
 }
 .foot-links a{display:inline-flex;align-items:center;gap:6px;}
-.foot-links a:hover{color:#eef0f3;}
+.foot-links a:hover{color:var(--accent);}
 .foot-links svg{width:13px;height:13px;}
 .foot-quote .foot-disclosure{
   position:relative;margin:24px auto 0;max-width:480px;text-align:center;
-  font-family:var(--mono);font-size:10.5px;line-height:1.6;letter-spacing:.02em;color:#5c6787;
+  font-family:var(--mono);font-size:10.5px;line-height:1.6;letter-spacing:.02em;color:var(--ink-faint);
 }
 
 /* ---------- CLICKABLE AFFORDANCE: ANIMATED UNDERLINE ---------- */
@@ -454,6 +439,15 @@ a.tag:hover, a.tag:focus-visible{border-color:var(--accent);color:var(--accent);
   .card:hover .thumb img, .zoomable:hover{transform:none;}
 }
 
+
+/* ---------- PHOSPHOR GLOW (accent only) ---------- */
+.cta:hover, .btn:hover { box-shadow: var(--glow); }
+.op-card:hover, .op-card:focus-within { box-shadow: var(--glow); }
+.card:hover, .card:focus-visible { box-shadow: var(--glow); }
+.badge-card .status::before { text-shadow: var(--glow); }
+@media (prefers-reduced-motion: reduce){
+  .cta:hover, .btn:hover, .op-card:hover, .card:hover { box-shadow:none; }
+}
 </style>
 </head>
 <body>
@@ -496,7 +490,7 @@ a.tag:hover, a.tag:focus-visible{border-color:var(--accent);color:var(--accent);
     </div>
     <div class="question">Understanding. Creating. Improving.</div>
     <h1>About Me</h1>
-    <p class="lede">Electrical and Mechanical Engineering student at Georgia Tech, lifelong learner, builder, and someone who has never quite stopped asking why.</p>
+    <p class="lede">Mechanical and Electrical Engineering student at Georgia Tech, lifelong learner, builder, and someone who has never quite stopped asking why.</p>
   </div>
 </section>
 
@@ -523,7 +517,7 @@ a.tag:hover, a.tag:focus-visible{border-color:var(--accent);color:var(--accent);
 
         <p>As I continued to explore engineering and science, I discovered the work and philosophy of physicist Richard Feynman. This perspective reinforced a belief that I had already started leaning towards: the best way to truly learn is to build, experiment, and explain ideas from their first principles. It has shaped how I approach every single project, from constructing my first 8-bit breadboard computer to researching different stocks.</p>
         <p>While engineering has taught me how to solve technical problems, serving as a youth leader at my local Hindu temple has taught me how to connect with people. Planning activities, mentoring younger students, and explaining ideas in an engaging way has shown me that understanding isn't complete until it can be shared. Those experiences have strengthened my communication, leadership, and patience just as much as my engineering projects have strengthened my technical skills.</p>
-        <p>Today, as an Electrical and Mechanical Engineering student at the Georgia Institute of Technology, I continue to pursue opportunities that challenge me to think deeply, build thoughtfully, and serve others. Whether I'm exploring sustainable energy technologies, designing new engineering solutions, mentoring younger students, or learning something entirely outside my field, my goal remains the same: to continuously learn, to create with purpose, and to use that knowledge to make a meaningful and lasting contribution to the world.</p>
+        <p>Today, as an Mechanical and Electrical Engineering student at the Georgia Institute of Technology, I continue to pursue opportunities that challenge me to think deeply, build thoughtfully, and serve others. Whether I'm exploring sustainable energy technologies, designing new engineering solutions, mentoring younger students, or learning something entirely outside my field, my goal remains the same: to continuously learn, to create with purpose, and to use that knowledge to make a meaningful and lasting contribution to the world.</p>
       </div>
     </div>
 

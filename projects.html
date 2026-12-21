@@ -6,23 +6,8 @@
 <title>Projects | Aryan Patel</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/theme.css">
 <style>
-:root{
-    --bg:#0e1116;
-    --bg-alt:#151920;
-    --panel:#151920;
-    --ink:#eef0f3;
-    --ink-soft:#9aa2ae;
-    --ink-faint:#5c6470;
-    --line:#262c36;
-    --accent:#5b8bff;
-    --accent-soft:#1b2436;
-    --laser:#e0332f;
-    --display:'Space Grotesk',sans-serif;
-    --body:'Inter',sans-serif;
-    --mono:'IBM Plex Mono',monospace;
-    --radius:2px;
-  }
   *{box-sizing:border-box;}
   html{scroll-behavior:smooth;}
   body{
@@ -146,7 +131,7 @@
 
   /* ---------- HERO DRAWING ---------- */
   .hero-right{position:relative;}
-  .drawing-svg{width:100%;height:auto;overflow:visible;border:1px solid var(--line);background:#fff;}
+  .drawing-svg{width:100%;height:auto;overflow:visible;border:1px solid var(--line);background:var(--media-bg);}
   .badge-card{
     position:absolute;top:-40px;right:0;
     background:var(--panel);border:1px solid var(--line);padding:16px 18px;
@@ -209,7 +194,7 @@
     margin-left:auto;width:30px;height:30px;border:1px solid var(--line);
     display:flex;align-items:center;justify-content:center;color:var(--accent);flex-shrink:0;
   }
-  .card:hover .tag-arrow{background:var(--accent);color:#fff;border-color:var(--accent);}
+  .card:hover .tag-arrow{background:var(--accent);color:var(--bg);border-color:var(--accent);}
 
   /* ---------- SKILLS ---------- */
   .skills-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;}
@@ -259,19 +244,19 @@
 
   /* ---------- FOOTER QUOTE ---------- */
   footer{
-    background:#0d1420;color:#eef0f3;padding:64px 0;position:relative;overflow:hidden;
+    background:var(--foot-bg);color:var(--ink);padding:64px 0;position:relative;overflow:hidden;
     border-top:1px solid var(--line);
   }
   footer .bp-lines{
     position:absolute;inset:0;opacity:.35;
     background:
-      linear-gradient(#1c2740 1px, transparent 1px) 0 0/48px 48px,
-      linear-gradient(90deg,#1c2740 1px, transparent 1px) 0 0/48px 48px;
+      linear-gradient(var(--foot-grid) 1px, transparent 1px) 0 0/48px 48px,
+      linear-gradient(90deg,var(--foot-grid) 1px, transparent 1px) 0 0/48px 48px;
   }
   .foot-quote{position:relative;text-align:center;max-width:640px;margin:0 auto;}
-  .foot-quote .mark{color:#4a76e8;font-family:var(--display);font-size:30px;}
+  .foot-quote .mark{color:var(--accent);font-family:var(--display);font-size:30px;}
   .foot-quote p{font-family:var(--display);font-size:24px;font-weight:600;line-height:1.4;margin:10px 0 14px;}
-  .foot-quote cite{font-family:var(--mono);font-size:12px;color:#7c88a6;font-style:normal;}
+  .foot-quote cite{font-family:var(--mono);font-size:12px;color:var(--ink-soft);font-style:normal;}
 
   @media (max-width:900px){
     .nav-links{display:none;}
@@ -305,7 +290,7 @@
 .page-hero .lede{font-size:17px;line-height:1.6;color:var(--ink-soft);max-width:640px;margin:0 0 20px;}
 .page-hero .tags{margin-top:8px;}
 
-.page-media{width:100%;border:1px solid var(--line);background:#fff;overflow:hidden;margin:0 0 8px;}
+.page-media{width:100%;border:1px solid var(--line);background:var(--media-bg);overflow:hidden;margin:0 0 8px;}
 .page-media img,.page-media svg{width:100%;height:auto;display:block;}
 .media-caption{font-family:var(--mono);font-size:11px;color:var(--ink-faint);letter-spacing:.03em;margin-bottom:44px;}
 
@@ -442,11 +427,11 @@
 .project-meta .m-value.accent{color:var(--accent);}
 .project-meta .m-value.accent::before{content:"● ";font-size:9px;}
 
-.annotated-photo{position:relative;border:1px solid var(--line);background:#fff;overflow:hidden;}
+.annotated-photo{position:relative;border:1px solid var(--line);background:var(--media-bg);overflow:hidden;}
 .annotated-photo img{width:100%;height:100%;display:block;object-fit:cover;}
 .callout{
   position:absolute;font-family:var(--mono);font-size:10px;letter-spacing:.03em;line-height:1.4;
-  color:var(--accent);background:rgba(255,255,255,.88);padding:3px 6px;border:1px solid var(--line);
+  color:var(--accent);background:rgba(228,232,231,.92);padding:3px 6px;border:1px solid var(--line);
   pointer-events:none;white-space:nowrap;
 }
 .callout .c-sub{color:var(--ink-faint);text-transform:none;letter-spacing:0;}
@@ -503,7 +488,7 @@
 .pv2-ctas{display:flex;gap:12px;flex-wrap:wrap;}
 .pv2-btn-solid{
   font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;
-  background:var(--accent);color:#fff;padding:13px 20px;display:inline-flex;align-items:center;gap:8px;
+  background:var(--accent);color:var(--bg);padding:13px 20px;display:inline-flex;align-items:center;gap:8px;
 }
 .pv2-btn-solid:hover{opacity:.9;}
 .pv2-btn-outline{
@@ -516,7 +501,7 @@
 /* Hero media with outside callouts */
 .pv2-media-wrap{position:relative;padding:38px 150px;}
 .pv2-media-frame{
-  position:relative;border:1px solid var(--line);background:#fff;overflow:hidden;
+  position:relative;border:1px solid var(--line);background:var(--media-bg);overflow:hidden;
   background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);
   background-size:28px 28px;background-color:var(--bg-alt);
 }
@@ -600,7 +585,7 @@
 
 /* Overview thumbnails (mechanical/system) */
 .ov-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;}
-.ov-tile{border:1px solid var(--line);background:#fff;aspect-ratio:1/1;position:relative;padding:10px;}
+.ov-tile{border:1px solid var(--line);background:var(--media-bg);aspect-ratio:1/1;position:relative;padding:10px;}
 .ov-label{position:absolute;top:8px;left:10px;font-family:var(--mono);font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);}
 .ov-tile svg{width:100%;height:100%;}
 .ov-tile img{width:100%;height:100%;object-fit:cover;}
@@ -664,14 +649,14 @@
 .icon-link:hover{border-color:var(--accent);color:var(--accent);}
 .foot-links{
   position:relative;margin-top:32px;display:flex;gap:24px;justify-content:center;flex-wrap:wrap;
-  font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#8b96b3;
+  font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);
 }
 .foot-links a{display:inline-flex;align-items:center;gap:6px;}
-.foot-links a:hover{color:#eef0f3;}
+.foot-links a:hover{color:var(--accent);}
 .foot-links svg{width:13px;height:13px;}
 .foot-quote .foot-disclosure{
   position:relative;margin:24px auto 0;max-width:480px;text-align:center;
-  font-family:var(--mono);font-size:10.5px;line-height:1.6;letter-spacing:.02em;color:#5c6787;
+  font-family:var(--mono);font-size:10.5px;line-height:1.6;letter-spacing:.02em;color:var(--ink-faint);
 }
 
 /* ---------- PROJECT DEMO VIDEO ----------
@@ -756,6 +741,18 @@ a.tag:hover, a.tag:focus-visible{border-color:var(--accent);color:var(--accent);
   .card:hover .thumb img, .zoomable:hover{transform:none;}
 }
 
+
+/* ---------- PHOSPHOR GLOW (accent only) ---------- */
+.cta:hover, .btn:hover { box-shadow: var(--glow); }
+.op-card:hover, .op-card:focus-within { box-shadow: var(--glow); }
+.card:hover, .card:focus-visible { box-shadow: var(--glow); }
+.badge-card .status::before,
+.project-meta .m-value.accent::before,
+.pv2-meta .pm-value.accent::before { text-shadow: var(--glow); }
+.timeline-step .t-dot { box-shadow: 0 0 0 1px var(--accent), var(--glow); }
+@media (prefers-reduced-motion: reduce){
+  .cta:hover, .btn:hover, .op-card:hover, .card:hover { box-shadow:none; }
+}
 </style>
 </head>
 <body>
@@ -1007,6 +1004,7 @@ a.tag:hover, a.tag:focus-visible{border-color:var(--accent);color:var(--accent);
               <li>Arduino Nano: coordinates both axes and switches the TTL laser diode on and off in sync with the scan</li>
               <li>NEMA 17 stepper motor driven by an <b>A4988 stepper driver</b>: controls the Y-axis</li>
               <li>Salvaged HDD spindle motor driven by a BLDC motor controller: spins the <b>12-facet polygon mirror</b> for the X-axis</li>
+              <li>An IR photointerrupter syncs laser timing to mirror position through interrupt-driven Arduino firmware. After a microcontroller failure that I traced to back-EMF from an unprotected motor circuit, I replaced the ATmega328P and identified the need for flyback diode protection.</li>
             </ul>
           </div>
           <div>
@@ -1272,7 +1270,7 @@ a.tag:hover, a.tag:focus-visible{border-color:var(--accent);color:var(--accent);
           <p>Everything changed when I began learning about Newtonian physics while at Georgia Tech. I found myself wondering if those same equations could be used to fix my model of the solar system. I saw it as an opportunity to revisit one of my earlier projects and rebuild it using a much deeper understanding of both physics and programming.</p>
           <p>First, I coded a small simulation that included the four rocky planets and the Sun. While this simulation was simple, it was a more accurate recreation of my older solar system simulation. While I had already reached my initial goal, I wanted to add the outer planets of the solar system into the simulation. After I reached Neptune, I had hit a wall. Due to the size of Neptune's orbit, it would not fit in the simulation window.</p>
           <p>To counteract this issue, I started developing a camera that I could use to move around and zoom into the different planets. Slowly, this cycle of development kept going until I had added dwarf planets, moons, comets, and asteroids. I also integrated small features such as custom textures for the planets so that the simulation gave a better user experience.</p>
-          <p>One of the biggest challenges I ran into was balancing realism with computational performance. As I expanded the simulator to include the Asteroid Belt, comets, and the Kuiper Belt, the number of calculations grew exponentially. This issue forced me to think about efficiency. I experimented with optimization techniques, reorganized parts of the simulation loop, and separated physics calculations from rendering.</p>
+          <p>One of the biggest challenges I ran into was balancing realism with computational performance. As I expanded the simulator to include the Asteroid Belt, comets, and the Kuiper Belt, the number of gravity calculations grew quadratically with every object I added. This issue forced me to think about efficiency. I experimented with optimization techniques, reorganized parts of the simulation loop, and separated physics calculations from rendering.</p>
           <p>Perhaps the most satisfying milestone came when I successfully scaled portions of the simulation to handle over one million objects. To reach that point, I had to implement several optimization techniques. The process of getting there taught me that at certain scales, optimization is the true backbone of a programming project.</p>
           <p>Although the simulator already models much of our solar system, I still consider it an ongoing project. In the future, I'd like to improve the numerical integration methods, simulate additional astronomical phenomena, incorporate spacecraft trajectories, and continue refining the user experience. Like many of my projects, I don't see it as something to finish; I see it as something that will continue growing as my own understanding grows.</p>
         </div>
@@ -1283,7 +1281,7 @@ a.tag:hover, a.tag:focus-visible{border-color:var(--accent);color:var(--accent);
           <div class="pv2-col-text">
             <div class="pv2-num">03</div>
             <h3 class="pv2-heading">Results</h3>
-            <p>The simulator tracks everything from the inner planets to individual moons and asteroids, with real orbital data behind every object.</p>
+            <p>The simulator tracks everything from the inner planets to individual moons and asteroids, with real orbital data behind every object. Gravity between the major bodies is computed with a Barnes-Hut quadtree (θ = 0.5) in O(N log N) time and integrated with velocity Verlet for long-term orbital stability. About 1.2 million asteroids and 5,000 comets are simulated as test particles under the gravity of the Sun, Jupiter and Saturn, and orbits are initialized from real orbital elements by solving Kepler's equation with Newton's method.</p>
           </div>
           <div class="res-grid-v2">
             <div>

@@ -6,23 +6,8 @@
 <title>Resume | Aryan Patel</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/theme.css">
 <style>
-:root{
-    --bg:#0e1116;
-    --bg-alt:#151920;
-    --panel:#151920;
-    --ink:#eef0f3;
-    --ink-soft:#9aa2ae;
-    --ink-faint:#5c6470;
-    --line:#262c36;
-    --accent:#5b8bff;
-    --accent-soft:#1b2436;
-    --laser:#e0332f;
-    --display:'Space Grotesk',sans-serif;
-    --body:'Inter',sans-serif;
-    --mono:'IBM Plex Mono',monospace;
-    --radius:2px;
-  }
   *{box-sizing:border-box;}
   html{scroll-behavior:smooth;}
   body{
@@ -155,19 +140,19 @@
 
   /* ---------- FOOTER QUOTE ---------- */
   footer{
-    background:#0d1420;color:#eef0f3;padding:64px 0;position:relative;overflow:hidden;
+    background:var(--foot-bg);color:var(--ink);padding:64px 0;position:relative;overflow:hidden;
     border-top:1px solid var(--line);
   }
   footer .bp-lines{
     position:absolute;inset:0;opacity:.35;
     background:
-      linear-gradient(#1c2740 1px, transparent 1px) 0 0/48px 48px,
-      linear-gradient(90deg,#1c2740 1px, transparent 1px) 0 0/48px 48px;
+      linear-gradient(var(--foot-grid) 1px, transparent 1px) 0 0/48px 48px,
+      linear-gradient(90deg,var(--foot-grid) 1px, transparent 1px) 0 0/48px 48px;
   }
   .foot-quote{position:relative;text-align:center;max-width:640px;margin:0 auto;}
-  .foot-quote .mark{color:#4a76e8;font-family:var(--display);font-size:30px;}
+  .foot-quote .mark{color:var(--accent);font-family:var(--display);font-size:30px;}
   .foot-quote p{font-family:var(--display);font-size:24px;font-weight:600;line-height:1.4;margin:10px 0 14px;}
-  .foot-quote cite{font-family:var(--mono);font-size:12px;color:#7c88a6;font-style:normal;}
+  .foot-quote cite{font-family:var(--mono);font-size:12px;color:var(--ink-soft);font-style:normal;}
 
   @media (max-width:900px){
     .nav-links{display:none;}
@@ -216,14 +201,14 @@
 .icon-link:hover{border-color:var(--accent);color:var(--accent);}
 .foot-links{
   position:relative;margin-top:32px;display:flex;gap:24px;justify-content:center;flex-wrap:wrap;
-  font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#8b96b3;
+  font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);
 }
 .foot-links a{display:inline-flex;align-items:center;gap:6px;}
-.foot-links a:hover{color:#eef0f3;}
+.foot-links a:hover{color:var(--accent);}
 .foot-links svg{width:13px;height:13px;}
 .foot-quote .foot-disclosure{
   position:relative;margin:24px auto 0;max-width:480px;text-align:center;
-  font-family:var(--mono);font-size:10.5px;line-height:1.6;letter-spacing:.02em;color:#5c6787;
+  font-family:var(--mono);font-size:10.5px;line-height:1.6;letter-spacing:.02em;color:var(--ink-faint);
 }
 
 /* ---------- CLICKABLE AFFORDANCE: ANIMATED UNDERLINE ---------- */
@@ -328,6 +313,13 @@ a.tag:hover, a.tag:focus-visible{border-color:var(--accent);color:var(--accent);
 .resume-project-row .rp-link svg{width:12px;height:12px;transition:transform .2s ease;}
 .resume-project-row .rp-link:hover svg{transform:translateX(3px);}
 
+
+/* ---------- PHOSPHOR GLOW (accent only) ---------- */
+.cta:hover, .btn:hover { box-shadow: var(--glow); }
+.op-card:hover, .op-card:focus-within { box-shadow: var(--glow); }
+@media (prefers-reduced-motion: reduce){
+  .cta:hover, .btn:hover, .op-card:hover { box-shadow:none; }
+}
 </style>
 </head>
 <body>
@@ -374,7 +366,7 @@ a.tag:hover, a.tag:focus-visible{border-color:var(--accent);color:var(--accent);
       <div class="rf-status" style="color:var(--accent);">PDF Available</div>
       <p>View the full one-page resume for the complete picture, including dates.</p>
       <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:18px;">
-        <a href="assets/Resume.pdf" class="cta" style="margin-top:0;" target="_blank" rel="noopener">View in Browser
+        <a href="assets/resume.pdf" class="cta" style="margin-top:0;" target="_blank" rel="noopener">View in Browser
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
         </a>
       </div>

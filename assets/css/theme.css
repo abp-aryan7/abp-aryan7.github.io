@@ -1,0 +1,25 @@
+:root{
+  --bg:#0b0f0e;          /* charcoal, faint green tint */
+  --bg-alt:#141a18;
+  --panel:#141a18;       /* gunmetal cards */
+  --ink:#e6eaea;         /* bright silver: headings, main text */
+  --ink-soft:#a9b2b0;    /* brushed steel: body text */
+  --ink-faint:#7d8785;   /* dark grey: labels, metadata */
+  --line:#2a3230;        /* grey borders */
+  --accent:#6bea8c;      /* the green glow */
+  --accent-soft:#12291f;
+  --laser:#e0332f;
+  --glow:0 0 10px rgba(107,234,140,.45);
+  --media-bg:#e4e8e7;    /* light silver behind CAD images */
+  --foot-bg:#070a09;
+  --foot-grid:#1c2321;
+  --display:'Space Grotesk',sans-serif;
+  --body:'Inter',sans-serif;
+  --mono:'IBM Plex Mono',monospace;
+  --radius:2px;
+}
+
+h1.name, .page-hero h1, .pv2-title, .contact-hero h1{
+  background:linear-gradient(180deg,#f4f6f6 0%,#b9c1bf 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
