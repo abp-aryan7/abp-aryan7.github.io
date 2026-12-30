@@ -1004,7 +1004,7 @@ a.tag:hover, a.tag:focus-visible{border-color:var(--accent);color:var(--accent);
               <li>Arduino Nano: coordinates both axes and switches the TTL laser diode on and off in sync with the scan</li>
               <li>NEMA 17 stepper motor driven by an <b>A4988 stepper driver</b>: controls the Y-axis</li>
               <li>Salvaged HDD spindle motor driven by a BLDC motor controller: spins the <b>12-facet polygon mirror</b> for the X-axis</li>
-              <li>An IR photointerrupter syncs laser timing to mirror position through interrupt-driven Arduino firmware. After a microcontroller failure that I traced to back-EMF from an unprotected motor circuit, I replaced the ATmega328P and identified the need for flyback diode protection.</li>
+              <li>An IR photointerrupter syncs laser timing to mirror position through interrupt-driven Arduino firmware. After a microcontroller failure that I traced as likely caused by back-EMF from an unprotected motor circuit, I replaced the ATmega328P and identified the need for flyback diode protection.</li>
             </ul>
           </div>
           <div>
